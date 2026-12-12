@@ -1,4 +1,4 @@
-# Hi, I'm Joshua 👋
+# Hi, I'm Joshua 
 
 Software Engineering B.S. student at California State University San Marcos (minor in Data Science, graduating May 2028).
 
